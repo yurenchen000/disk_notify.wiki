@@ -19,11 +19,25 @@ https://core.telegram.org/bots/api#getupdates
 `curl -s "https://api.telegram.org/bot$BOT_TOKEN/getUpdates" | jq`  
 pick the .chat.id from result json
 
-## feishu
+## feishu (飞书)
 https://open.feishu.cn/document/client-docs/bot-v3/add-custom-bot#42b6d092
 
 1. add custom_bot (自定义机器人) to your chat group  
 // seems need Desktop Client; maybe mobile or web can't add that bot)
 
 2. get the bot_token (the uuid) from `Bot Betails > Webhook URL`
+
+## wework (企业微信)
+https://hiflow.tencent.com/docs/applications/wwx-robot/  
+https://developer.work.weixin.qq.com/document/path/99110#markdown%E7%B1%BB%E5%9E%8B
+
+1. add bot to your chat group
+// in your wework app
+
+2. get the bot webhook address, something like:  
+https://qyapi.weixin.qq.com/cgi-bin/webhook/send?key=AAAAAAAA-1111-2222-3333-AAAAAAAAAAAA
+
+
+
+
 
