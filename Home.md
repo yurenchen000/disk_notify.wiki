@@ -27,6 +27,18 @@ https://open.feishu.cn/document/client-docs/bot-v3/add-custom-bot#42b6d092
 
 2. get the bot_token (the uuid) from `Bot Betails > Webhook URL`
 
+## dingtalk (钉钉)
+https://open.dingtalk.com/document/robots/custom-robot-access
+
+`群聊 > 群设置 > 机器人 > 添加 自定义机器人`  
+//安全设置, 不选加签
+
+获得 webhook 地址
+https://oapi.dingtalk.com/robot/send?access_token=AAAAAAAAAAAAAAAABBBBBBBBBBBBBCCCCCCCCCCCCCCC
+
+结尾 access_token 的值
+
+
 ## wework (企业微信)
 https://hiflow.tencent.com/docs/applications/wwx-robot/  
 https://developer.work.weixin.qq.com/document/path/99110#markdown%E7%B1%BB%E5%9E%8B
@@ -37,7 +49,7 @@ https://developer.work.weixin.qq.com/document/path/99110#markdown%E7%B1%BB%E5%9E
 2. get the bot webhook address, something like:  
 https://qyapi.weixin.qq.com/cgi-bin/webhook/send?key=AAAAAAAA-1111-2222-3333-AAAAAAAAAAAA
 
-
+get the value of `key=...`
 
 
 
