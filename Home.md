@@ -52,4 +52,11 @@ https://qyapi.weixin.qq.com/cgi-bin/webhook/send?key=AAAAAAAA-1111-2222-3333-AAA
 get the value of `key=...`
 
 
+## pushplus (推送加)
+//push msg to wechat
+
+get your push token (and topic) from  
+http://www.pushplus.plus/  
+http://www.pushplus.plus/push2.html  
+
 
