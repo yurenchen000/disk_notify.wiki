@@ -65,3 +65,8 @@ http://www.pushplus.plus/push2.html
 get your SPT (simple push token)  
 https://wxpusher.zjiecode.com/docs/#/?id=spt
 
+## ServerChan (Server酱)
+//push msg to wechat
+
+get your sendkey from  
+https://sct.ftqq.com/
