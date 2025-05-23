@@ -59,4 +59,9 @@ get your push token (and topic) from
 http://www.pushplus.plus/  
 http://www.pushplus.plus/push2.html  
 
+## WxPusher
+//can't push to wechat anymore, need install app
+
+get your SPT (simple push token)  
+https://wxpusher.zjiecode.com/docs/#/?id=spt
 
