@@ -2,6 +2,8 @@ Welcome to the disk_notify wiki!
 
 # backends
 
+![preview.jpg](https://github.com/user-attachments/assets/db457044-0021-49db-a3d3-1de797ef5f5c)
+
 ## telegram
 
 how to get bot_token and chat_id?
